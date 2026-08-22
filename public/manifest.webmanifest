@@ -1,0 +1,51 @@
+{
+  "name": "MoneyAI — Your AI Money Assistant",
+  "short_name": "MoneyAI",
+  "description": "An on-device AI personal finance assistant. Chat about your spending, track your budget, and browse transactions by day.",
+  "start_url": "/?source=pwa",
+  "id": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "orientation": "portrait-primary",
+  "background_color": "#0A0D16",
+  "theme_color": "#0A0D16",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Chat",
+      "url": "/chat",
+      "description": "Ask MoneyAI about your spending"
+    },
+    {
+      "name": "Dashboard",
+      "url": "/dashboard",
+      "description": "View balance, budget and categories"
+    },
+    {
+      "name": "Calendar",
+      "url": "/calendar",
+      "description": "Browse transactions by day"
+    }
+  ]
+}

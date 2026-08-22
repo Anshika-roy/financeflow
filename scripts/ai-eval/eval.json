@@ -1,0 +1,1217 @@
+[
+  {
+    "userMessage": "Had dinner for ₹400",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "dinner",
+      "transaction": {
+        "amount": 400,
+        "type": "expense",
+        "category": "food",
+        "description": "dinner",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Flight ticket ₹4000",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Flight",
+      "transaction": {
+        "amount": 4000,
+        "type": "expense",
+        "category": "travel",
+        "description": "Flight ticket",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Paid ₹300",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "for",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "I bought food",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "amount",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "What are my top expenses?",
+    "expectedOutput": {
+      "intent": "financial_question",
+      "message": "expenses",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Netflix subscription ₹199",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Netflix",
+      "transaction": {
+        "amount": 199,
+        "type": "expense",
+        "category": "fun",
+        "description": "Netflix subscription",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Can I afford a new car?",
+    "expectedOutput": {
+      "intent": "advice",
+      "message": "afford",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Had dinner for ₹410",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "dinner",
+      "transaction": {
+        "amount": 410,
+        "type": "expense",
+        "category": "food",
+        "description": "dinner",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Flight ticket ₹4100",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Flight",
+      "transaction": {
+        "amount": 4100,
+        "type": "expense",
+        "category": "travel",
+        "description": "Flight ticket",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Paid ₹310",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "for",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "I bought food",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "amount",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "What are my top expenses?",
+    "expectedOutput": {
+      "intent": "financial_question",
+      "message": "expenses",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Netflix subscription ₹209",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Netflix",
+      "transaction": {
+        "amount": 209,
+        "type": "expense",
+        "category": "fun",
+        "description": "Netflix subscription",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Can I afford a new car?",
+    "expectedOutput": {
+      "intent": "advice",
+      "message": "afford",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Had dinner for ₹420",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "dinner",
+      "transaction": {
+        "amount": 420,
+        "type": "expense",
+        "category": "food",
+        "description": "dinner",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Flight ticket ₹4200",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Flight",
+      "transaction": {
+        "amount": 4200,
+        "type": "expense",
+        "category": "travel",
+        "description": "Flight ticket",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Paid ₹320",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "for",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "I bought food",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "amount",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "What are my top expenses?",
+    "expectedOutput": {
+      "intent": "financial_question",
+      "message": "expenses",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Netflix subscription ₹219",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Netflix",
+      "transaction": {
+        "amount": 219,
+        "type": "expense",
+        "category": "fun",
+        "description": "Netflix subscription",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Can I afford a new car?",
+    "expectedOutput": {
+      "intent": "advice",
+      "message": "afford",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Had dinner for ₹430",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "dinner",
+      "transaction": {
+        "amount": 430,
+        "type": "expense",
+        "category": "food",
+        "description": "dinner",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Flight ticket ₹4300",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Flight",
+      "transaction": {
+        "amount": 4300,
+        "type": "expense",
+        "category": "travel",
+        "description": "Flight ticket",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Paid ₹330",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "for",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "I bought food",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "amount",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "What are my top expenses?",
+    "expectedOutput": {
+      "intent": "financial_question",
+      "message": "expenses",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Netflix subscription ₹229",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Netflix",
+      "transaction": {
+        "amount": 229,
+        "type": "expense",
+        "category": "fun",
+        "description": "Netflix subscription",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Can I afford a new car?",
+    "expectedOutput": {
+      "intent": "advice",
+      "message": "afford",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Had dinner for ₹440",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "dinner",
+      "transaction": {
+        "amount": 440,
+        "type": "expense",
+        "category": "food",
+        "description": "dinner",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Flight ticket ₹4400",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Flight",
+      "transaction": {
+        "amount": 4400,
+        "type": "expense",
+        "category": "travel",
+        "description": "Flight ticket",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Paid ₹340",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "for",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "I bought food",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "amount",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "What are my top expenses?",
+    "expectedOutput": {
+      "intent": "financial_question",
+      "message": "expenses",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Netflix subscription ₹239",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Netflix",
+      "transaction": {
+        "amount": 239,
+        "type": "expense",
+        "category": "fun",
+        "description": "Netflix subscription",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Can I afford a new car?",
+    "expectedOutput": {
+      "intent": "advice",
+      "message": "afford",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Had dinner for ₹450",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "dinner",
+      "transaction": {
+        "amount": 450,
+        "type": "expense",
+        "category": "food",
+        "description": "dinner",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Flight ticket ₹4500",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Flight",
+      "transaction": {
+        "amount": 4500,
+        "type": "expense",
+        "category": "travel",
+        "description": "Flight ticket",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Paid ₹350",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "for",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "I bought food",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "amount",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "What are my top expenses?",
+    "expectedOutput": {
+      "intent": "financial_question",
+      "message": "expenses",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Netflix subscription ₹249",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Netflix",
+      "transaction": {
+        "amount": 249,
+        "type": "expense",
+        "category": "fun",
+        "description": "Netflix subscription",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Can I afford a new car?",
+    "expectedOutput": {
+      "intent": "advice",
+      "message": "afford",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Had dinner for ₹460",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "dinner",
+      "transaction": {
+        "amount": 460,
+        "type": "expense",
+        "category": "food",
+        "description": "dinner",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Flight ticket ₹4600",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Flight",
+      "transaction": {
+        "amount": 4600,
+        "type": "expense",
+        "category": "travel",
+        "description": "Flight ticket",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Paid ₹360",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "for",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "I bought food",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "amount",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "What are my top expenses?",
+    "expectedOutput": {
+      "intent": "financial_question",
+      "message": "expenses",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Netflix subscription ₹259",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Netflix",
+      "transaction": {
+        "amount": 259,
+        "type": "expense",
+        "category": "fun",
+        "description": "Netflix subscription",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Can I afford a new car?",
+    "expectedOutput": {
+      "intent": "advice",
+      "message": "afford",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Had dinner for ₹470",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "dinner",
+      "transaction": {
+        "amount": 470,
+        "type": "expense",
+        "category": "food",
+        "description": "dinner",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Flight ticket ₹4700",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Flight",
+      "transaction": {
+        "amount": 4700,
+        "type": "expense",
+        "category": "travel",
+        "description": "Flight ticket",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Paid ₹370",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "for",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "I bought food",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "amount",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "What are my top expenses?",
+    "expectedOutput": {
+      "intent": "financial_question",
+      "message": "expenses",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Netflix subscription ₹269",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Netflix",
+      "transaction": {
+        "amount": 269,
+        "type": "expense",
+        "category": "fun",
+        "description": "Netflix subscription",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Can I afford a new car?",
+    "expectedOutput": {
+      "intent": "advice",
+      "message": "afford",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Had dinner for ₹480",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "dinner",
+      "transaction": {
+        "amount": 480,
+        "type": "expense",
+        "category": "food",
+        "description": "dinner",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Flight ticket ₹4800",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Flight",
+      "transaction": {
+        "amount": 4800,
+        "type": "expense",
+        "category": "travel",
+        "description": "Flight ticket",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Paid ₹380",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "for",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "I bought food",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "amount",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "What are my top expenses?",
+    "expectedOutput": {
+      "intent": "financial_question",
+      "message": "expenses",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Netflix subscription ₹279",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Netflix",
+      "transaction": {
+        "amount": 279,
+        "type": "expense",
+        "category": "fun",
+        "description": "Netflix subscription",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Can I afford a new car?",
+    "expectedOutput": {
+      "intent": "advice",
+      "message": "afford",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Had dinner for ₹490",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "dinner",
+      "transaction": {
+        "amount": 490,
+        "type": "expense",
+        "category": "food",
+        "description": "dinner",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Flight ticket ₹4900",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Flight",
+      "transaction": {
+        "amount": 4900,
+        "type": "expense",
+        "category": "travel",
+        "description": "Flight ticket",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Paid ₹390",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "for",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "I bought food",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "amount",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "What are my top expenses?",
+    "expectedOutput": {
+      "intent": "financial_question",
+      "message": "expenses",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Netflix subscription ₹289",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Netflix",
+      "transaction": {
+        "amount": 289,
+        "type": "expense",
+        "category": "fun",
+        "description": "Netflix subscription",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Can I afford a new car?",
+    "expectedOutput": {
+      "intent": "advice",
+      "message": "afford",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Had dinner for ₹500",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "dinner",
+      "transaction": {
+        "amount": 500,
+        "type": "expense",
+        "category": "food",
+        "description": "dinner",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Flight ticket ₹5000",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Flight",
+      "transaction": {
+        "amount": 5000,
+        "type": "expense",
+        "category": "travel",
+        "description": "Flight ticket",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Paid ₹400",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "for",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "I bought food",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "amount",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "What are my top expenses?",
+    "expectedOutput": {
+      "intent": "financial_question",
+      "message": "expenses",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Netflix subscription ₹299",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Netflix",
+      "transaction": {
+        "amount": 299,
+        "type": "expense",
+        "category": "fun",
+        "description": "Netflix subscription",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Can I afford a new car?",
+    "expectedOutput": {
+      "intent": "advice",
+      "message": "afford",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Had dinner for ₹510",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "dinner",
+      "transaction": {
+        "amount": 510,
+        "type": "expense",
+        "category": "food",
+        "description": "dinner",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Flight ticket ₹5100",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Flight",
+      "transaction": {
+        "amount": 5100,
+        "type": "expense",
+        "category": "travel",
+        "description": "Flight ticket",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Paid ₹410",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "for",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "I bought food",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "amount",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "What are my top expenses?",
+    "expectedOutput": {
+      "intent": "financial_question",
+      "message": "expenses",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Netflix subscription ₹309",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Netflix",
+      "transaction": {
+        "amount": 309,
+        "type": "expense",
+        "category": "fun",
+        "description": "Netflix subscription",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Can I afford a new car?",
+    "expectedOutput": {
+      "intent": "advice",
+      "message": "afford",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Had dinner for ₹520",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "dinner",
+      "transaction": {
+        "amount": 520,
+        "type": "expense",
+        "category": "food",
+        "description": "dinner",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Flight ticket ₹5200",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Flight",
+      "transaction": {
+        "amount": 5200,
+        "type": "expense",
+        "category": "travel",
+        "description": "Flight ticket",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Paid ₹420",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "for",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "I bought food",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "amount",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "What are my top expenses?",
+    "expectedOutput": {
+      "intent": "financial_question",
+      "message": "expenses",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Netflix subscription ₹319",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Netflix",
+      "transaction": {
+        "amount": 319,
+        "type": "expense",
+        "category": "fun",
+        "description": "Netflix subscription",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Can I afford a new car?",
+    "expectedOutput": {
+      "intent": "advice",
+      "message": "afford",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Had dinner for ₹530",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "dinner",
+      "transaction": {
+        "amount": 530,
+        "type": "expense",
+        "category": "food",
+        "description": "dinner",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Flight ticket ₹5300",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Flight",
+      "transaction": {
+        "amount": 5300,
+        "type": "expense",
+        "category": "travel",
+        "description": "Flight ticket",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Paid ₹430",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "for",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "I bought food",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "amount",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "What are my top expenses?",
+    "expectedOutput": {
+      "intent": "financial_question",
+      "message": "expenses",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Netflix subscription ₹329",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Netflix",
+      "transaction": {
+        "amount": 329,
+        "type": "expense",
+        "category": "fun",
+        "description": "Netflix subscription",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Can I afford a new car?",
+    "expectedOutput": {
+      "intent": "advice",
+      "message": "afford",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Had dinner for ₹540",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "dinner",
+      "transaction": {
+        "amount": 540,
+        "type": "expense",
+        "category": "food",
+        "description": "dinner",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Flight ticket ₹5400",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Flight",
+      "transaction": {
+        "amount": 5400,
+        "type": "expense",
+        "category": "travel",
+        "description": "Flight ticket",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Paid ₹440",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "for",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "I bought food",
+    "expectedOutput": {
+      "intent": "clarification",
+      "message": "amount",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "What are my top expenses?",
+    "expectedOutput": {
+      "intent": "financial_question",
+      "message": "expenses",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  },
+  {
+    "userMessage": "Netflix subscription ₹339",
+    "expectedOutput": {
+      "intent": "transaction_create",
+      "message": "Netflix",
+      "transaction": {
+        "amount": 339,
+        "type": "expense",
+        "category": "fun",
+        "description": "Netflix subscription",
+        "date": "2026-08-22"
+      },
+      "requires_confirmation": true
+    }
+  },
+  {
+    "userMessage": "Can I afford a new car?",
+    "expectedOutput": {
+      "intent": "advice",
+      "message": "afford",
+      "transaction": null,
+      "requires_confirmation": false
+    }
+  }
+]

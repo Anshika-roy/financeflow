@@ -1,0 +1,10 @@
+{
+  "production": {
+    "provider": "EdgeFunctionAIProvider",
+    "model": "gpt-4o-mini",
+    "datasetVersion": "v1",
+    "evaluationScore": null,
+    "date": "2026-08-22",
+    "notes": "Current baseline model before fine-tuning. Strict JSON format and validation applied."
+  }
+}
