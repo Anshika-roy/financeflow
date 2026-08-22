@@ -47,7 +47,13 @@ export function AuthPage() {
           throw signInError;
         }
       } else {
-        const { data, error: signUpError } = await supabase.auth.signUp({ email, password });
+        const { data, error: signUpError } = await supabase.auth.signUp({ 
+          email, 
+          password,
+          options: {
+            emailRedirectTo: window.location.origin
+          }
+        });
         
         if (signUpError) {
            if (signUpError.status === 429) {
@@ -57,11 +63,11 @@ export function AuthPage() {
         }
 
         if (data.user && data.user.identities && data.user.identities.length === 0) {
-           throw new Error("This email is already registered.");
+           throw new Error("This email is already registered. Try logging in instead.");
         }
 
         if (data.user && !data.session) {
-           setSuccessMsg('Account created successfully! Please check your email to confirm your account.');
+           setSuccessMsg('Account created! Please check your email to confirm. (If testing, you may need to disable "Confirm email" in Supabase settings).');
            setIsLogin(true); // Switch to login view for when they come back
         }
       }
