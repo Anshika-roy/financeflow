@@ -1,5 +1,4 @@
 import { useNavigate } from 'react-router-dom';
-import { aiInsight } from '@/data/seed';
 import { DashboardHeader } from '@/components/dashboard/DashboardHeader';
 import { BalanceCard } from '@/components/dashboard/BalanceCard';
 import { BudgetCard } from '@/components/dashboard/BudgetCard';
@@ -25,7 +24,7 @@ export function DashboardPage() {
     expenses
   };
 
-  const insightToDisplay = latestInsight ? latestInsight.description : (transactions.length === 0 ? "Add your first transaction to get personalized AI insights." : aiInsight);
+  const insightToDisplay = latestInsight ? latestInsight.description : (transactions.length === 0 ? "Add your first transaction to get personalized AI insights." : "No AI insights generated yet. AI analyzes patterns after significant transactions.");
 
   // Compute Categories dynamically
   const categoryMap = new Map<string, { amount: number, key: string }>();
